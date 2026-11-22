@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Study application
+- Keep lesson content in the typed local data module with position-sorted sections and the original section/content fields, so a future API can replace the source without changing the presentation.
+- Use longest-match local dictionary segmentation with sentence entries taking precedence, so multi-character words and contextual meanings remain intact.
+- Track exercise tiles by their original indices rather than text, so repeated words can be selected and removed independently.
+- Keep prototype interactions in React state and do not add persistence or external services without a new request, because this study experience is frontend-only.
